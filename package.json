@@ -1,0 +1,8 @@
+{
+  "name": "cloud-cost-optimizer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check app.js"
+  }
+}
